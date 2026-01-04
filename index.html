@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday My Love 💖 | Lincoln & Nqobile</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Pacifico&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Background Music -->
+    <audio id="bg-music" loop>
+        <source src="https://assets.mixkit.co/music/preview/mixkit-romantic-sunset-687.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+    
+    <!-- Floating Elements -->
+    <div class="floating-hearts"></div>
+    <div class="floating-roses"></div>
+    <div class="floating-petals"></div>
+    
+    <!-- Main Container -->
+    <div class="container">
+        <!-- Music Control -->
+        <div class="music-control">
+            <button id="play-music" class="music-btn">
+                <i class="fas fa-play"></i> Play Music
+            </button>
+            <button id="pause-music" class="music-btn">
+                <i class="fas fa-pause"></i> Pause
+            </button>
+        </div>
+        
+        <!-- Main Content -->
+        <header class="header">
+            <div class="sparkle-text">
+                <h1 class="main-title">Happy Birthday My Love <span class="heart-pulse">💖</span></h1>
+            </div>
+            <div class="name-container">
+                <h2 class="her-name">Desire Nqobile Khumalo</h2>
+                <div class="name-underline"></div>
+            </div>
+            <p class="subtitle">Today we celebrate the most beautiful soul I know</p>
+        </header>
+        
+        <!-- Love Counter -->
+        <div class="love-counter">
+            <div class="counter-box">
+                <i class="fas fa-heart counter-icon"></i>
+                <div class="counter-number" id="days-counter">100000</div>
+                <div class="counter-label">Days I've Loved You</div>
+            </div>
+        </div>
+        
+        <!-- Navigation -->
+        <nav class="main-nav">
+            <a href="index.html" class="nav-link active">
+                <i class="fas fa-home"></i> Home
+            </a>
+            <a href="gallery.html" class="nav-link">
+                <i class="fas fa-images"></i> Gallery
+            </a>
+            <a href="love.html" class="nav-link">
+                <i class="fas fa-heart"></i> Love Letter
+            </a>
+        </nav>
+        
+        <!-- Main Button -->
+        <div class="button-container">
+            <a href="gallery.html" class="heart-button">
+                Enter My Heart <span class="rose-icon">🌹</span>
+                <div class="button-sparkle"></div>
+            </a>
+        </div>
+        
+        <!-- Footer -->
+        <footer class="footer">
+            <p>A gift from Lincoln to his beautiful girlfriend Nqobile</p>
+            <p class="footer-heart">❤️</p>
+        </footer>
+    </div>
+    
+    <!-- Popup Love Note -->
+    <div class="popup-overlay" id="popup-overlay">
+        <div class="popup">
+            <div class="popup-header">
+                <h3>My Dearest Desire</h3>
+                <button class="close-popup" id="close-popup">&times;</button>
+            </div>
+            <div class="popup-content">
+                <p>Every day with you feels like a beautiful dream. Happy Birthday my love! ❤️</p>
+                <p class="popup-signature">- Lincoln</p>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
